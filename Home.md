@@ -1,0 +1,1 @@
+This repo is to understand the JavaScript and React framework the repo has two directory :React and JavaScript
